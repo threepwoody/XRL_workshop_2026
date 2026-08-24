@@ -4,3 +4,17 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 instructor_guide.md
+# Instructor-only material — must never reach the student repo
+HANDOVER.md
+transfer_document.md
+workshop_lessons.md
+workshop_code_walkthrough.md
+workshop lessons.txt
+reference_solutions_old.py
+workshop_notebook_old*.py
+
+# Figures kept locally but not distributed
+state_*.png
+state_grid_*.png
+extra_*.png
+fig1_*.png
