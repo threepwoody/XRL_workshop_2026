@@ -21,7 +21,7 @@ pip install notebook
 jupyter notebook
 ```
 
-Open `workshop_notebook.ipynb`, run the cells from the top. The first cell installs
+Open `workshop_notebook.ipynb` and run the cells from the top. The first cell installs
 everything else.
 
 - Python 3.10–3.13.
